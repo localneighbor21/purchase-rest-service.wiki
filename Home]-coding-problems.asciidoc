@@ -1,0 +1,12 @@
+                  welcome to purchase-rest-service
+today i am going to talk about coding problems that may occur when coding, this also includes to termux.
+termux is an android app that can be used to manage files and hack other mobile devices.
++html+ for example can be used in dev tools on chrome to create a server or a web-page.
+talking a bout web-page, visit spark.com for a free making website creator, from school to work.
+i will add another wiki site about termux.
+
+thank you,
+local neighbor(21)
+
+       
+
